@@ -35,7 +35,7 @@ export default function HomePage() {
           imageSrc="https://img.b2bpic.net/free-photo/person-shopping_1048-1695.jpg"
           floatingCards={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/real-food-pyramid-arrangement-still-life_23-2150239005.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/real-food-pyramid-arrangement-still-life_23-2150239005.jpg?_wi=1",
               name: "Fresh Produce"
             },
             {
@@ -58,7 +58,7 @@ export default function HomePage() {
             },
             {
               title: "Grocery Shelves",
-              imageSrc: "https://img.b2bpic.net/free-photo/real-food-pyramid-arrangement-still-life_23-2150239005.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/real-food-pyramid-arrangement-still-life_23-2150239005.jpg?_wi=2",
               imageAlt: "assorted fresh produce and grains"
             },
             {
