@@ -48,48 +48,38 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryCupTrack" data-webild-section-id="GalleryCupTrack-1" data-section="gallery" data-scene>
         <GalleryCupTrack
-          tag="Community Store"
-          title="Inside Kanomu Shopping Centre"
+          tag="Around the shop"
+          title="A few corners of the shop"
           items={[
             {
-              title: "Fresh Produce",
-              imageSrc: "https://img.b2bpic.net/free-photo/various-fruits-with-vegetable-wood-background_1150-4875.jpg",
-              imageAlt: "Various fruits with vegetable on wood background"
+              title: "Espresso Bar",
+              imageSrc: "https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1800",
+              imageAlt: "Barista preparing espresso at coffee shop bar"
             },
             {
-              title: "Grocery Shelves",
-              imageSrc: "https://img.b2bpic.net/free-photo/real-food-pyramid-arrangement-still-life_23-2150239005.jpg?_wi=2",
-              imageAlt: "assorted fresh produce and grains"
+              title: "Window Seating",
+              imageSrc: "https://images.pexels.com/photos/4349775/pexels-photo-4349775.jpeg?auto=compress&cs=tinysrgb&w=900",
+              imageAlt: "Cozy coffee shop window seating with natural light"
             },
             {
-              title: "Pantry Staples",
-              imageSrc: "https://img.b2bpic.net/free-photo/cooking-concept-with-variety-raw-pasta-marble-surface_114579-45684.jpg",
-              imageAlt: "Cooking concept with variety of raw pasta on marble surface. "
+              title: "Pour Over Bar",
+              imageSrc: "photo://barista pouring water for pour over drip coffee in modern cafe",
+              imageAlt: "Barista pouring water for pour over drip coffee"
             },
             {
-              title: "Doorstep Delivery",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-delivery-guy-with-motorcycle-pizza_23-2148247977.jpg",
-              imageAlt: "Medium shot delivery guy with motorcycle and pizza"
+              title: "Fresh Pastries",
+              imageSrc: "photo://freshly baked croissants and pastries in coffee shop glass display",
+              imageAlt: "Freshly baked croissants and pastries in coffee shop glass display"
             },
             {
-              title: "Order Fulfillment",
-              imageSrc: "https://img.b2bpic.net/free-photo/delivery-woman-holding-clipboard-pen-t-shirt-pants-cap-looking-cheery_176474-12217.jpg",
-              imageAlt: "Delivery woman holding clipboard and pen in t-shirt, pants, cap and looking cheery"
+              title: "Roasting Room",
+              imageSrc: "photo://artisan coffee beans roaster machine in coffee shop",
+              imageAlt: "Artisan coffee beans roaster machine in coffee shop"
             },
             {
-              title: "Everyday Care",
-              imageSrc: "https://img.b2bpic.net/free-photo/composition-cleaning-objects_23-2148104552.jpg",
-              imageAlt: "Composition of cleaning objects"
-            },
-            {
-              title: "Daily Essentials",
-              imageSrc: "https://img.b2bpic.net/free-photo/horizontal-shot-surprised-amazed-curly-haired-young-woman-embraces-fresh-vegetables-fruits-wrapped-paper-reacts-something-unexpected-carries-grocery-isolated-brown-background_273609-62770.jpg",
-              imageAlt: "Horizontal shot of surprised amazed curly haired young woman embraces fresh vegetables and fruits wrapped in paper reacts to something unexpected carries grocery isolated over brown background"
-            },
-            {
-              title: "Hygiene Supplies",
-              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-medical-mask-with-hand-sanitizer-copy-space_23-2148781180.jpg",
-              imageAlt: "Flat lay of medical mask with hand sanitizer and copy space"
+              title: "Community Table",
+              imageSrc: "photo://wooden communal table in cozy artisan coffee shop interior",
+              imageAlt: "Wooden communal table in cozy artisan coffee shop interior"
             }
           ]}
         />
