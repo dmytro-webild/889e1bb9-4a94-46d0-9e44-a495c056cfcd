@@ -48,48 +48,38 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryCupTrack" data-webild-section-id="GalleryCupTrack-1" data-section="gallery" data-scene>
         <GalleryCupTrack
-          tag="Community Store"
-          title="Inside Kanomu Shopping Centre"
+          tag="Around the shop"
+          title="A few corners of the shop"
           items={[
             {
-              title: "Fresh Produce",
-              imageSrc: "https://img.b2bpic.net/free-photo/various-fruits-with-vegetable-wood-background_1150-4875.jpg",
-              imageAlt: "Various fruits with vegetable on wood background"
+              title: "Espresso Bar",
+              imageSrc: "https://img.b2bpic.net/free-photo/bartender-preparing-coffee-drink-coffee-machine_23-2148326704.jpg",
+              imageAlt: "Bartender preparing coffee drink at coffee machine"
             },
             {
-              title: "Grocery Shelves",
-              imageSrc: "https://img.b2bpic.net/free-photo/real-food-pyramid-arrangement-still-life_23-2150239005.jpg?_wi=2",
-              imageAlt: "assorted fresh produce and grains"
+              title: "Window Seating",
+              imageSrc: "https://img.b2bpic.net/free-photo/african-american-woman-is-sitting-alone-cafe_53876-31458.jpg",
+              imageAlt: "African American woman is sitting alone at a cafe"
             },
             {
-              title: "Pantry Staples",
-              imageSrc: "https://img.b2bpic.net/free-photo/cooking-concept-with-variety-raw-pasta-marble-surface_114579-45684.jpg",
-              imageAlt: "Cooking concept with variety of raw pasta on marble surface. "
+              title: "Pour Over Bar",
+              imageSrc: "https://img.b2bpic.net/free-photo/coffee-maker-coffee-shop_23-2148366609.jpg",
+              imageAlt: "Coffee maker in coffee shop"
             },
             {
-              title: "Doorstep Delivery",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-delivery-guy-with-motorcycle-pizza_23-2148247977.jpg",
-              imageAlt: "Medium shot delivery guy with motorcycle and pizza"
+              title: "Fresh Pastries",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-shot-delicious-croissants-being-prerpared_181624-56837.jpg",
+              imageAlt: "Beautiful shot of delicious croissants being prerpared"
             },
             {
-              title: "Order Fulfillment",
-              imageSrc: "https://img.b2bpic.net/free-photo/delivery-woman-holding-clipboard-pen-t-shirt-pants-cap-looking-cheery_176474-12217.jpg",
-              imageAlt: "Delivery woman holding clipboard and pen in t-shirt, pants, cap and looking cheery"
+              title: "Roasting Room",
+              imageSrc: "https://img.b2bpic.net/free-photo/many-hot-freshly-baked-coffee-beans-fall-from-best-professional-large-coffee-roaster_346278-554.jpg",
+              imageAlt: "Many hot freshly baked coffee beans fall from best professional large coffee roaster"
             },
             {
-              title: "Everyday Care",
-              imageSrc: "https://img.b2bpic.net/free-photo/composition-cleaning-objects_23-2148104552.jpg",
-              imageAlt: "Composition of cleaning objects"
-            },
-            {
-              title: "Daily Essentials",
-              imageSrc: "https://img.b2bpic.net/free-photo/horizontal-shot-surprised-amazed-curly-haired-young-woman-embraces-fresh-vegetables-fruits-wrapped-paper-reacts-something-unexpected-carries-grocery-isolated-brown-background_273609-62770.jpg",
-              imageAlt: "Horizontal shot of surprised amazed curly haired young woman embraces fresh vegetables and fruits wrapped in paper reacts to something unexpected carries grocery isolated over brown background"
-            },
-            {
-              title: "Hygiene Supplies",
-              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-medical-mask-with-hand-sanitizer-copy-space_23-2148781180.jpg",
-              imageAlt: "Flat lay of medical mask with hand sanitizer and copy space"
+              title: "Community Table",
+              imageSrc: "https://img.b2bpic.net/free-photo/empty-chair-table_1339-4302.jpg",
+              imageAlt: "Empty chair and table"
             }
           ]}
         />
