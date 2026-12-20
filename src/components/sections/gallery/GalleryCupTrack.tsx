@@ -28,33 +28,33 @@ export type GalleryCupTrackProps = {
 const DEFAULT_ITEMS: GalleryItem[] = [
   {
     title: "Espresso Bar",
-    imageSrc: "https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    imageAlt: "Barista preparing espresso at coffee shop bar"
+    imageSrc: "https://img.b2bpic.net/free-photo/brown-bean-coffee-beans-black_1303-1918.jpg",
+    imageAlt: "brown bean coffee beans black"
   },
   {
     title: "Window Seating",
-    imageSrc: "https://images.pexels.com/photos/4349775/pexels-photo-4349775.jpeg?auto=compress&cs=tinysrgb&w=900",
-    imageAlt: "Cozy coffee shop window seating with natural light"
+    imageSrc: "https://img.b2bpic.net/free-photo/round-base-clear-drinking-glasses-brown-wooden-table-round-black-white-pendant-lamp_410324-63.jpg",
+    imageAlt: "Round base clear drinking glasses on brown wooden table and round black and white pendant lamp"
   },
   {
     title: "Pour Over Bar",
-    imageSrc: "photo://barista pouring water for pour over drip coffee in modern cafe",
-    imageAlt: "Barista pouring water for pour over drip coffee"
+    imageSrc: "https://img.b2bpic.net/free-photo/background-brown-bean-roasted-beans_1303-1923.jpg",
+    imageAlt: "background brown bean roasted beans"
   },
   {
     title: "Fresh Pastries",
-    imageSrc: "photo://freshly baked croissants and pastries in coffee shop glass display",
-    imageAlt: "Freshly baked croissants and pastries in coffee shop glass display"
+    imageSrc: "https://img.b2bpic.net/free-photo/croissants-tray_23-2147985149.jpg",
+    imageAlt: "Croissants tray"
   },
   {
     title: "Roasting Room",
-    imageSrc: "photo://artisan coffee beans roaster machine in coffee shop",
-    imageAlt: "Artisan coffee beans roaster machine in coffee shop"
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-coffee-grinder-beans_329181-20898.jpg",
+    imageAlt: "Close up of coffee grinder and beans"
   },
   {
     title: "Community Table",
-    imageSrc: "photo://wooden communal table in cozy artisan coffee shop interior",
-    imageAlt: "Wooden communal table in cozy artisan coffee shop interior"
+    imageSrc: "https://img.b2bpic.net/free-photo/table-set-dinning-table_1339-6420.jpg",
+    imageAlt: "table set on dinning table"
   }
 ];
 
