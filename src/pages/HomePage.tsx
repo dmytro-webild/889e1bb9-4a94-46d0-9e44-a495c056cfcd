@@ -53,33 +53,33 @@ export default function HomePage() {
           items={[
             {
               title: "Espresso Bar",
-              imageSrc: "https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1800",
-              imageAlt: "Barista preparing espresso at coffee shop bar"
+              imageSrc: "https://img.b2bpic.net/free-photo/bartender-preparing-coffee-drink-coffee-machine_23-2148326704.jpg",
+              imageAlt: "Bartender preparing coffee drink at coffee machine"
             },
             {
               title: "Window Seating",
-              imageSrc: "https://images.pexels.com/photos/4349775/pexels-photo-4349775.jpeg?auto=compress&cs=tinysrgb&w=900",
-              imageAlt: "Cozy coffee shop window seating with natural light"
+              imageSrc: "https://img.b2bpic.net/free-photo/african-american-woman-is-sitting-alone-cafe_53876-31458.jpg",
+              imageAlt: "African American woman is sitting alone at a cafe"
             },
             {
               title: "Pour Over Bar",
-              imageSrc: "photo://barista pouring water for pour over drip coffee in modern cafe",
-              imageAlt: "Barista pouring water for pour over drip coffee"
+              imageSrc: "https://img.b2bpic.net/free-photo/coffee-maker-coffee-shop_23-2148366609.jpg",
+              imageAlt: "Coffee maker in coffee shop"
             },
             {
               title: "Fresh Pastries",
-              imageSrc: "photo://freshly baked croissants and pastries in coffee shop glass display",
-              imageAlt: "Freshly baked croissants and pastries in coffee shop glass display"
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-shot-delicious-croissants-being-prerpared_181624-56837.jpg",
+              imageAlt: "Beautiful shot of delicious croissants being prerpared"
             },
             {
               title: "Roasting Room",
-              imageSrc: "photo://artisan coffee beans roaster machine in coffee shop",
-              imageAlt: "Artisan coffee beans roaster machine in coffee shop"
+              imageSrc: "https://img.b2bpic.net/free-photo/many-hot-freshly-baked-coffee-beans-fall-from-best-professional-large-coffee-roaster_346278-554.jpg",
+              imageAlt: "Many hot freshly baked coffee beans fall from best professional large coffee roaster"
             },
             {
               title: "Community Table",
-              imageSrc: "photo://wooden communal table in cozy artisan coffee shop interior",
-              imageAlt: "Wooden communal table in cozy artisan coffee shop interior"
+              imageSrc: "https://img.b2bpic.net/free-photo/empty-chair-table_1339-4302.jpg",
+              imageAlt: "Empty chair and table"
             }
           ]}
         />
