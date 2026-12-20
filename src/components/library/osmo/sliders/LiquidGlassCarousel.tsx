@@ -25,10 +25,10 @@ interface LiquidGlassCarouselProps {
 }
 
 const defaultItems: LiquidGlassItem[] = [
-  { image: "https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1800", title: "Espresso Bar", alt: "Barista preparing espresso at coffee shop bar" },
-  { image: "https://images.pexels.com/photos/4349775/pexels-photo-4349775.jpeg?auto=compress&cs=tinysrgb&w=900", title: "Window Seating", alt: "Cozy coffee shop window seating with natural light" },
-  { image: "photo://barista pouring water for pour over drip coffee in modern cafe", title: "Pour Over Bar", alt: "Barista pouring water for pour over drip coffee" },
-  { image: "photo://freshly baked croissants and pastries in coffee shop glass display", title: "Fresh Pastries", alt: "Freshly baked croissants and pastries in coffee shop glass display" },
+  { image: "https://img.b2bpic.net/free-photo/portrait-young-man-working-as-barista-making-coffee-restaurant-barista-apron-white-shirt-standing-with-cup-coffee-his-workplace-coffee-shop_574295-4957.jpg", title: "Espresso Bar", alt: "Portrait of young man working as barista and making coffee in restaurant Barista in apron and white shirt standing with " },
+  { image: "https://img.b2bpic.net/free-photo/happy-young-students-drinking-coffee-using-digital-tablet-sitting-window-sill-college-campus-break_613910-5895.jpg", title: "Window Seating", alt: "Happy young students drinking coffee and using a digital tablet sitting on a window sill at a college campus during a br" },
+  { image: "https://img.b2bpic.net/free-photo/male-barista-with-pouring-water-coffee-filter_23-2148824418.jpg", title: "Pour Over Bar", alt: "Male barista with pouring water in coffee filter" },
+  { image: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600", title: "Fresh Pastries", alt: "freshly baked croissants and pastries in coffee shop glass display" },
 ];
 
 const vertexShader = `
